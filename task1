@@ -1,0 +1,16 @@
+#include <iostream>
+#include <clocale>
+using namespace std;
+int practiceTime(int a, int b) {
+    return a * b;
+}
+int main() {
+    setlocale(LC_ALL, "Russian");
+    int a, b;
+    cout << "Сколько минут занимаетесь в день? ";
+    cin >> a;
+    cout << "Сколько дней занимаетесь? ";
+    cin >> b;
+    cout << "Общее время в минутах: " << practiceTime(a, b);
+    return 0;
+}
