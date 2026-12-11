@@ -1,0 +1,20 @@
+#include <iostream>
+#include <clocale>
+using namespace std;
+void showRoom(int room, int floor = 1)
+{
+    cout << "Номер класса: " << room << endl;
+    cout << "Этаж: " << floor << endl;
+}
+int main()
+{
+    setlocale(LC_ALL, "Russian");
+    int a, b;
+    cout << "Введите номер класса: ";
+    cin >> a;
+    showRoom(a);
+    cout << "Введите номер класса и этаж: ";
+    cin >> a >> b;
+    showRoom(a, b);
+    return 0;
+}
