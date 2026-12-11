@@ -1,0 +1,17 @@
+#include <iostream>
+#include <clocale>
+using namespace std;
+void addLesson(int& lessons)
+{
+    lessons = lessons + 1;
+}
+int main()
+{
+    setlocale(LC_ALL, "Russian");
+    int a;
+    cout << "Введите количество занятий: ";
+    cin >> a;
+    addLesson(a);
+    cout << "Количество занятий после добавления: " << a << endl;
+    return 0;
+}
