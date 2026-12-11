@@ -1,0 +1,23 @@
+#include <iostream>
+#include <clocale>
+using namespace std;
+int notes(int a, int b)
+{
+    return a + b;
+}
+int notes(int a, int b, int c)
+{
+    return a + b + c;
+}
+int main()
+{
+    setlocale(LC_ALL, "Russian");
+    int a, b, c;
+    cout << "Введите два количества сыгранных нот: ";
+    cin >> a >> b;
+    cout << "Сумма нот: " << notes(a, b) << endl;
+    cout << "Введите три количества сыгранных нот: ";
+    cin >> a >> b >> c;
+    cout << "Сумма нот: " << notes(a, b, c) << endl;
+    return 0;
+}
